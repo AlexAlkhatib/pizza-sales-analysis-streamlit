@@ -1,25 +1,20 @@
-# 🎈 Blank app template
+# 🍕 Pizza Sales Analysis (Streamlit)
 
-A simple Streamlit app template for you to modify!
+Tableau de bord Streamlit pour analyser les ventes de pizzas : indicateurs clés, filtres, ventes par taille et par catégorie, fusion et concaténation des fichiers, box plot et export Excel des résultats.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+Les datasets (`pizza_sales.xlsx`, `pizza_size.csv`, `pizza_category.csv`, `another_pizza_sales.xlsx`, `pizza_sales_voucher.xlsx`) sont chargés automatiquement depuis GitHub (dépôt `AlexAlkhatib/pizza-sales-analysis`, dossier `data`). Aucune clé API n'est nécessaire.
 
-### How to run it on your own machine
+## Lancer l'application en local
 
-Prerequisite: install `uv` if you don't already have it.
-
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+Dépendances : `streamlit`, `pandas`, `openpyxl`, `matplotlib` (voir `requirements.txt`).
 
-   ```
-   $ uv sync
-   ```
+## Déployer sur Streamlit Community Cloud
 
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+1. Pousser le projet sur GitHub.
+2. Sur Streamlit Community Cloud, créer une application avec `streamlit_app.py` comme fichier principal.
+3. Streamlit installe les dépendances depuis `requirements.txt`.

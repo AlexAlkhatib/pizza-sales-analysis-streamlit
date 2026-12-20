@@ -1,11 +1,14 @@
 [project]
-name = "blank-app-template"
+name = "pizza-sales-analysis-streamlit"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Tableau de bord Streamlit pour analyser les ventes de pizzas."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "matplotlib>=3.8",
 ]
 
 [tool.uv]
