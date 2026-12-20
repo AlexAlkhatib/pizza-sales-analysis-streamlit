@@ -1,4 +1,4 @@
-# 🍕 Pizza Sales Analysis (Streamlit)
+# 🍕 Pizza Sales Analysis
 
 Tableau de bord Streamlit pour analyser les ventes de pizzas : indicateurs clés, filtres, ventes par taille et par catégorie, fusion et concaténation des fichiers, box plot et export Excel des résultats.
 
